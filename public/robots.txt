@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://happy2834.github.io/couple-flying-chess/sitemap.xml
