@@ -824,7 +824,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "text": "用手指模仿抽插动作，快速进出30秒",
         "executor": "both",
         "moveDelta": 0
-      }
+      },
       {
         "text": "互相帮对方自慰，直到一方高潮",
         "executor": "both",
