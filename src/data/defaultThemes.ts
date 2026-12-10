@@ -98,7 +98,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
   {
     "id": "love",
     "name": "暧昧升温",
-    "desc": "感官挑逗与浪漫前戏 (Level 2)",
+    "desc": "感官挑逗与浪漫前戏 (Level 1)",
     "audience": "common",
     "tasks": [
       {
@@ -281,7 +281,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
   {
     "id": "couple",
     "name": "干柴烈火",
-    "desc": "褪去衣物与肌肤相亲 (Level 3)",
+    "desc": "褪去衣物与肌肤相亲 (Level 2)",
     "audience": "common",
     "tasks": [
       {
@@ -340,7 +340,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "蒙上对方眼睛（用手或衣物），亲吻他/她身上的三个部位让其猜测",
+        "text": "蒙上对方眼睛（用手或衣物），亲吻他/她身上的三个部位",
         "executor": "both",
         "moveDelta": 0
       },
@@ -410,11 +410,6 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "尝试用嘴解开对方内衣的扣子",
-        "executor": "both",
-        "moveDelta": 0
-      },
-      {
         "text": "把头钻进被窝里，只露出脚丫",
         "executor": "both",
         "moveDelta": 0
@@ -454,17 +449,12 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "executor": "both",
         "moveDelta": 0
       },
-      {
-        "text": "只穿内裤，模仿摔跤动作纠缠在一起",
-        "executor": "both",
-        "moveDelta": 0
-      }
     ]
   },
   {
     "id": "intimate",
     "name": "极度诱惑",
-    "desc": "边缘性行为与深度取悦 (Level 4)",
+    "desc": "边缘性行为与深度取悦 (Level 3)",
     "audience": "common",
     "tasks": [
       {
@@ -568,7 +558,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "用舌尖快速弹动刺激对方的小豆豆/龟头",
+        "text": "用舌尖快速弹动刺激对方的小豆豆/龟头30秒",
         "executor": "both",
         "moveDelta": 0
       },
@@ -593,7 +583,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "把对方的手绑住（用皮带或睡衣腰带），进行口交",
+        "text": "把对方的手绑住（用皮带或睡衣腰带），进行口交30秒",
         "executor": "both",
         "moveDelta": 0
       },
@@ -647,7 +637,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
   {
     "id": "advanced",
     "name": "灵肉合一",
-    "desc": "实战冲刺与特殊玩法 (Level 5)",
+    "desc": "实战冲刺与特殊玩法 (Level 4)",
     "audience": "common",
     "tasks": [
       {
@@ -875,12 +865,12 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "女方拖住双乳喂男方吃nai头",
+        "text": "女方拖住双乳喂男方吃奶头",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "亲舔对方丝袜腿",
+        "text": "男方亲舔对方丝袜腿",
         "executor": "male",
         "moveDelta": 0
       },
@@ -910,7 +900,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "看着对方紫薇30秒",
+        "text": "帮对方自慰30秒",
         "executor": "both",
         "moveDelta": 0
       },
@@ -920,7 +910,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "抓住丝足把玩同时后入1分钟",
+        "text": "抓住丝足把玩1分钟",
         "executor": "both",
         "moveDelta": 0
       },
@@ -930,7 +920,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "自己紫薇并用手插对方妹妹或撸弟弟30秒",
+        "text": "自己自慰并用手插对方妹妹或撸弟弟30秒",
         "executor": "both",
         "moveDelta": 0
       },
@@ -965,17 +955,17 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "对方站着，自己跪着给对方kou30秒",
+        "text": "男对方站着，女方跪着口交30秒",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "传教士姿势，快进快出50次",
+        "text": "传教士姿势，快进快出20次",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "69式相互kou交30秒",
+        "text": "69式相互口交30秒",
         "executor": "both",
         "moveDelta": 0
       },
@@ -985,12 +975,12 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "抱住丝臀cha入30下",
+        "text": "抱住丝臀插入20下",
         "executor": "male",
         "moveDelta": 0
       },
       {
-        "text": "女方为男方kou交并玩弄弟弟30秒",
+        "text": "女方为男方口交并玩弄弟弟30秒",
         "executor": "female",
         "moveDelta": 0
       },
@@ -1035,7 +1025,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "一起洗澡，并给对方打上沐浴露，游戏结束前不准洗",
+        "text": "结束后一起洗澡，并给对方打上沐浴露，游戏结束前不准洗",
         "executor": "both",
         "moveDelta": 0
       },
@@ -2414,7 +2404,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
   },
   {
     "id": "qlyx2-8",
-    "name": "绅士仆人",
+    "name": "女王男仆版",
     "desc": "从旧版「绅士仆人」迁移",
     "audience": "common",
     "tasks": [
@@ -2657,235 +2647,282 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
   },
   {
     "id": "qlyx2-9",
-    "name": "甜心宝贝",
-    "desc": "从旧版「甜心宝贝」迁移",
+    "name": "玩弄奴御版",
+    "desc": "（女对男）",
     "audience": "common",
     "tasks": [
       {
-        "text": "为男主捏肩捶背并不断吸吮男主耳垂",
+        "text": "脱掉男方裤子，只留内裤（不脱衣服）",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "为男主跳脱衣热舞掀衣让男主亲吻揉捏乳房",
+        "text": "脱光男方上身衣物",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "被男主伸进内裤和私处，边呻吟边扭动屁股",
+        "text": "让男方帮自己穿上丝袜，并亲吻脚背30秒",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "亲吻吸吮男主脚趾头",
+        "text": "用丝袜脚趾轻轻摩擦男方JJ（隔着内裤） 30秒",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "被男主暴力揉搓乳房并用两指夹住乳头使劲揪",
+        "text": "隔着内裤抚摸男方JJ，直到男方勃起",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "被疯狂吸吮乳头并被男主伸进内裤用手指抽插",
+        "text": "亲吻吸吮男方乳头30秒，同时手握住男方JJ",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "帮男主从拉链处掏出JJ用舌尖刺激",
+        "text": "用丝袜脚趾摩擦男方乳头 30秒",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "为主人爱抚JJ同时用舌头不停舔男主乳头",
+        "text": "把胸按在男方脸上让男方吮吸，同时用手抚摸男方JJ",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "用双乳为男主推油按摩背部和臀部至男主满意",
+        "text": "隔着内裤用手给男方撸管20秒",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "竖起男主JJ用私处为JJ做360度环绕按摩",
+        "text": "隔着内裤用脚玩弄男方JJ 30秒",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "跪着双手拷背后为男主忘我的kou交并拍视频",
+        "text": "脱掉男方内裤，帮男方口交30秒（不准射）",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "跪着双手拷背后被男主疯狂的抽插嘴巴一分钟",
+        "text": "在男方的JJ上涂抹番茄酱（酸奶），并帮男方口交30秒舔干净",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "趴着撅屁股男主快慢深浅不断变化的任意抽插",
+        "text": "男方坐着，女方跪着给男方口交30秒",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "平躺扒开小阴唇说：痒，主人行行好快来CAO我吧",
+        "text": "用脚轻踩男方JJ 30秒",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "自摸胸部并扣模蜜穴说我好寂寞被男主拍视频",
+        "text": "用丝袜脚按住男方的脸，并用手玩弄男方JJ 30秒",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "被牵狗绳趴着为男主舔JJ舔不好就被狠抽皮鞭",
+        "text": "把男方的双手绑住，并用丝袜脚趾摩擦男方JJ 30秒，女方拍视频",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "被男主用棒棒糖抽插后再甜食棒棒糖反复多次",
+        "text": "在男方的JJ上涂抹润滑油，双手玩弄男方JJ 30秒（没有女方同意不准射）",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "自己扒开蜜穴后被男主用黄瓜疯狂抽插",
+        "text": "双手握住男方JJ，一只手顺时针旋转，一只手逆时针旋转30秒（没有女方同意不准射）",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "被男主抽插3次下体接着被男主插3次嘴巴，反复3次",
+        "text": "男方跪立，女方从后方用双手玩弄男方JJ 30秒，同时在耳边哈气，（没有女方同意不准射）",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "被男主再下体塞跳跳糖后猛烈抽插30秒",
+        "text": "五指交叉握住男方丁丁玩弄男方 30秒（没有女方同意不准射）",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "用酒瓶紫薇并被拍视频紫薇私处被拍高清照",
+        "text": "男方面对镜子战立，女方从后方用双手玩弄男方JJ 30秒，男方看镜子里的自己（没有女方同意不准射）",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "阴蒂被男主用嘴巴嘬住不放两分钟并不停舌舔",
+        "text": "在男方的JJ上涂抹润滑油，并用双脚夹住男方JJ撸动30秒（没有女方同意不准射）",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "不断变化姿势让男主拍10张露yin道做手机壁纸",
+        "text": "一直脚垫男方JJ下面，另一只脚摩擦男方JJ 30秒，拍视频",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "男主JJ上涂番茄酱让女仆舔食干净反复数次",
+        "text": "双脚脚心相对，听女方口令（1、2、1）时快时慢，男方按节奏抽插（不准射），女方拍视频",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "为男主表演老虎吃香肠的魔术把香肠塞入下体",
+        "text": "双脚玩弄男方JJ，快射时停止，听男方呻吟和祈求",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "被男主后抱亲吻，左手捏熊右手抚摸抽插蜜穴",
+        "text": "让男方说好听的话，女方满意后让男方选择发射位置（手、足、胸）",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "被男主用色戒的姿势抽插一分钟",
+        "text": "用男方所选方式给男方射精，女方拍视频，射精后继续刺激1分钟直至男方求饶",
+        "executor": "both",
+        "moveDelta": 0
+      },
+    ]
+  },
+  {
+    "id": "qlyx2-10",
+    "name": "玩弄奴御版",
+    "desc": "（男对女）",
+    "audience": "common",
+    "tasks": [
+      {
+        "text": "脱掉女方裤子，只留内裤（不脱衣服）",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "趴跪着被男主不断猛烈插入抽出数次至求饶为止",
+        "text": "脱光女方上身衣物",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "被男主紧紧抓住两个基本点逐步深入一个中心",
+        "text": "含住女方乳头30秒，同时手抚摸女方下面",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "胸部涂油为男主不停nai交和kou交至男主满意",
+        "text": "用脚趾轻轻摩擦女方下面（隔着内裤） 30秒",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "被男主边CAO边亲一分钟",
+        "text": "隔着内裤抚摸女方下面，直到女方湿润",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "装醉酒女不省人事被主人任意摧残三分钟",
+        "text": "亲吻吸吮女方乳头30秒，让女方手握住男方JJ",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "激烈反抗后被男主强奸，为了不吃亏把男主强奸",
+        "text": "女方乳头涂抹酸奶，男方舔干净",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "双手涂油变换各种手势为男主JJ做精致SPA",
+        "text": "女方坐在男方上扭动30秒，露出骚货表情",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "女仆用阴道吞下JJ收紧阴道为男主反复拔罐",
+        "text": "女方坐着，男方把JJ塞女方嘴里，同时用手玩弄女方胸",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "被JJ打脸后退3格",
+        "text": "把女方双手绑住，并用手玩弄女方下面 30秒",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "后ru抽插20次",
+        "text": "手伸进内裤玩弄女方下面 30秒",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "再淋浴房开着淋浴帮男主kou交",
+        "text": "脱掉女方内裤，帮女方口交30秒",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "插入不动女仆喊CAO我一次随后男主抽插一次",
+        "text": "在女方的阴道上涂抹酸奶，男方用嘴舔干净",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "口含跳跳糖为男主kou交",
+        "text": "女方坐着，男方跪着给女方口交30秒",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "在阴道中倒满啤酒/白水供男主引用",
+        "text": "一只手掐住女方脖子，一只手插进女方阴道抽插30秒",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "趴跪被男主双手抓胳膊用JJ爆菊花一分钟",
+        "text": "一只手伸进女方嘴里让她含住，一只手插进女方阴道抽插30秒",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "撅腚剥开蜜穴自摸阴蒂求男主CAO死自己算了",
+        "text": "双指插进女方阴道，男方用手指在女方阴道里打圈30秒",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "在女仆屁股写上：性奴 后疯狂抽插",
+        "text": "双指插进女方阴道，女方自己动，边动边呻吟30秒，男方拍视频",
         "executor": "both",
         "moveDelta": 0
       },
       {
-        "text": "不断舌舔吸撸舌头打转让男主高潮口射并吞精",
+        "text": "女方在镜子前战立，男方从后面抱住女方，男方用手抚摸女方胸和下面30秒，女方欣赏镜子里的自己",
         "executor": "both",
         "moveDelta": 0
-      }
+      },
+      {
+        "text": "让女方叫爸爸，说一些dirty talk",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
+        "text": "女方在镜子前战立，男方用手指从后面插进女方阴道，女方欣赏镜子里的自己",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
+        "text": "女方躺下，双腿张开，男方用手指抽查使女方高潮并喷水，拍视频",
+        "executor": "both",
+        "moveDelta": 0
+      },
+    ]
+  },
+  {
+    "id": "qlyx2-11",
+    "name": "圣诞节版",
+    "desc": "（购买圣诞情趣内衣、震动棒）",
+    "audience": "common",
+    "tasks": [
+      {
+        "text": "脱掉女方裤子，只留内裤（不脱衣服）",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
+        "text": "脱光女方上身衣物",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      
     ]
   },
 ];
