@@ -13,9 +13,9 @@ const MINE_MODE_THEMES: Theme[] = [
       { text: '说出最近一次因为对方心动的具体瞬间', executor: 'both', moveDelta: 0 },
       { text: '回答：你最希望对方今晚主动做的一件小事是什么？', executor: 'both', moveDelta: 0 },
       { text: '说出一个你平时不好意思开口表达的需求', executor: 'both', moveDelta: 0 },
-      { text: '回答：对方哪个细节最容易让你失去抵抗力？', executor: 'both', moveDelta: 0 },
+      { text: '你幻想中喝对方xx的场景是在哪里？', executor: 'both', moveDelta: 0 },
       { text: '说出一件你想和对方一起尝试、但还没说出口的事', executor: 'both', moveDelta: 0 },
-      { text: '回答：如果今晚只能保留一个亲密动作，你会选什么？', executor: 'both', moveDelta: 0 },
+      { text: '你映像最深的和对方亲热是哪一次？', executor: 'both', moveDelta: 0 },
       { text: '说出你最喜欢对方夸你的哪一句话', executor: 'both', moveDelta: 0 },
       { text: '回答：你希望下一次做爱出现在哪个场景里？', executor: 'both', moveDelta: 0 },
       { text: '说出一个你喜欢的动作', executor: 'both', moveDelta: 0 },
@@ -2631,7 +2631,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
   },
   {
     "id": "qlyx2-9",
-    "name": "玩弄奴御版",
+    "name": "女主人玩弄奴御版",
     "desc": "（女对男）",
     "audience": "common",
     "tasks": [
@@ -2677,6 +2677,11 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
       },
       {
         "text": "隔着内裤用手给男方撸管20秒",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
+        "text": "男方躺平被女主踩JJ 60秒",
         "executor": "both",
         "moveDelta": 0
       },
@@ -2766,6 +2771,11 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
+        "text": "用丝袜套住男生JJ撸射",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
         "text": "用男方所选方式给男方射精，女方拍视频，射精后继续刺激1分钟直至男方求饶",
         "executor": "both",
         "moveDelta": 0
@@ -2774,7 +2784,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
   },
   {
     "id": "qlyx2-10",
-    "name": "玩弄奴御版",
+    "name": "男主人玩弄奴御版",
     "desc": "（男对女）",
     "audience": "common",
     "tasks": [
@@ -2814,7 +2824,27 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
+        "text": "女方跪着帮男主深喉30秒",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
         "text": "女方坐在男方上扭动30秒，露出骚货表情",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
+        "text": "男方牵绳拉着女方到门口口交30秒",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
+        "text": "男方牵绳拉着女方去楼梯间口交30秒",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
+        "text": "女方脱光战立双手按在门上（被搜身状），让男主自由玩弄1分钟",
         "executor": "both",
         "moveDelta": 0
       },
@@ -2835,11 +2865,6 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
       },
       {
         "text": "脱掉女方内裤，帮女方口交30秒",
-        "executor": "both",
-        "moveDelta": 0
-      },
-      {
-        "text": "在女方的阴道上涂抹酸奶，男方用嘴舔干净",
         "executor": "both",
         "moveDelta": 0
       },
@@ -2880,6 +2905,11 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
       },
       {
         "text": "女方在镜子前战立，男方用手指从后面插进女方阴道，女方欣赏镜子里的自己",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
+        "text": "男主牵着女方到镜子前口交30秒，并拍照留念",
         "executor": "both",
         "moveDelta": 0
       },
@@ -2943,6 +2973,11 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
       },
       {
         "text": "男方帮女方口交60秒",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
+        "text": "去镜前帮对方口交60秒",
         "executor": "both",
         "moveDelta": 0
       },
