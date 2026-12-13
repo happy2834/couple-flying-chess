@@ -17,9 +17,9 @@ const MINE_MODE_THEMES: Theme[] = [
       { text: '说出一件你想和对方一起尝试、但还没说出口的事', executor: 'both', moveDelta: 0 },
       { text: '回答：如果今晚只能保留一个亲密动作，你会选什么？', executor: 'both', moveDelta: 0 },
       { text: '说出你最喜欢对方夸你的哪一句话', executor: 'both', moveDelta: 0 },
-      { text: '回答：你希望下一次约会出现在哪个场景里？', executor: 'both', moveDelta: 0 },
-      { text: '说出一个你觉得对方特别可爱的习惯', executor: 'both', moveDelta: 0 },
-      { text: '回答：你最想被对方怎样哄开心？', executor: 'both', moveDelta: 0 }
+      { text: '回答：你希望下一次做爱出现在哪个场景里？', executor: 'both', moveDelta: 0 },
+      { text: '说出一个你喜欢的动作', executor: 'both', moveDelta: 0 },
+      { text: '回答：你最想被对方怎样玩弄？', executor: 'both', moveDelta: 0 }
     ]
   },
   {
@@ -29,16 +29,15 @@ const MINE_MODE_THEMES: Theme[] = [
     audience: 'common',
     modes: ['mineDare'],
     tasks: [
-      { text: '看着对方眼睛，用认真语气夸对方三个优点', executor: 'both', moveDelta: 0 },
-      { text: '给对方一个不少于20秒的拥抱', executor: 'both', moveDelta: 0 },
-      { text: '用手指在对方掌心写一句暗号，让对方猜', executor: 'both', moveDelta: 0 },
-      { text: '让对方指定一个称呼，并用这个称呼说一句情话', executor: 'both', moveDelta: 0 },
-      { text: '为对方按摩肩颈1分钟', executor: 'both', moveDelta: 0 },
-      { text: '贴近对方耳边，用很轻的声音说一句喜欢', executor: 'both', moveDelta: 0 },
-      { text: '和对方十指紧扣，保持30秒不说话', executor: 'both', moveDelta: 0 },
-      { text: '模仿对方撒娇或害羞的样子', executor: 'both', moveDelta: 0 },
-      { text: '让对方选择一个脸颊或额头亲吻', executor: 'both', moveDelta: 0 },
-      { text: '把下一分钟的主动权交给对方安排', executor: 'both', moveDelta: 0 }
+      { text: '帮对方口交60秒', executor: 'both', moveDelta: 0 },
+      { text: '帮对方足交60秒', executor: 'female', moveDelta: 0 },
+      { text: '帮对方手交60秒', executor: 'both', moveDelta: 0 },
+      { text: '含住男方JJ并拍照留念', executor: 'female', moveDelta: 0 },
+      { text: '在在男方脸上，让男方感受到你的爱意', executor: 'female', moveDelta: 0 },
+      { text: '舔女方的私密部位60秒，并拍照留念', executor: 'male', moveDelta: 0 },
+      { text: '边帮男方口交，边含情脉脉看着对方', executor: 'female', moveDelta: 0 },
+      { text: '舌吻60秒', executor: 'both', moveDelta: 0 },
+      { text: '双手拖住女方胸，并吮吸60秒', executor: 'male', moveDelta: 0 }
     ]
   }
 ];
@@ -2181,12 +2180,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "让TA穿上内裤后舔勃起/出水",
-        "executor": "both",
-        "moveDelta": 0
-      },
-      {
-        "text": "女用下体为男生JJ按摩一分钟",
+        "text": "女用脚为男生JJ按摩一分钟",
         "executor": "female",
         "moveDelta": 0
       },
@@ -2221,7 +2215,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "拴上十字扣抽插一分钟不许射",
+        "text": "拴上十字扣抽插30秒不许射",
         "executor": "both",
         "moveDelta": 0
       },
@@ -2277,7 +2271,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
       },
       {
         "text": "拴绳跪在TA面前口交30秒",
-        "executor": "both",
+        "executor": "female",
         "moveDelta": 0
       },
       {
@@ -2306,11 +2300,6 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "胸夹铃铛后入抽插一分钟",
-        "executor": "female",
-        "moveDelta": 0
-      },
-      {
         "text": "捆绑拉倒卫生间淋湿",
         "executor": "both",
         "moveDelta": 0
@@ -2336,7 +2325,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "女生双手涂润滑油交替快速lu管",
+        "text": "女生双手涂润滑油交替快速撸管",
         "executor": "male",
         "moveDelta": 0
       },
@@ -2356,7 +2345,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "让ta嘴夹铃铛口交30秒",
+        "text": "让ta口交30秒",
         "executor": "both",
         "moveDelta": 0
       },
@@ -2366,12 +2355,12 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "绑在椅子上紫薇给他看",
+        "text": "绑在椅子上自慰给他看",
         "executor": "female",
         "moveDelta": 0
       },
       {
-        "text": "女张开嘴巴被男抽插一分钟",
+        "text": "女张开嘴巴被男抽插30秒",
         "executor": "female",
         "moveDelta": 0
       },
@@ -2419,7 +2408,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "跪着忘情的吸舔女王的脚趾头知道女王满意",
+        "text": "跪着忘情的吸舔女王的脚趾头直到女王满意",
         "executor": "male",
         "moveDelta": 0
       },
@@ -2429,7 +2418,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "被女王握住JJ拍张高清照设置为手机屏幕",
+        "text": "被女王握住JJ拍张高清照片留念",
         "executor": "male",
         "moveDelta": 0
       },
@@ -2474,7 +2463,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "被女王lu管膨胀到最大，被女王坐入使劲夹JJ",
+        "text": "被女王撸管膨胀到最大，被女王坐入使劲夹JJ",
         "executor": "male",
         "moveDelta": 0
       },
@@ -2489,7 +2478,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "女王用手紫薇后让男仆吸吮手指反复多次",
+        "text": "女王用手自慰后让男仆吸吮手指反复多次",
         "executor": "female",
         "moveDelta": 0
       },
@@ -2499,7 +2488,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "女王双腿抱住男仆腰部命其疯狂胡乱抽插一分钟",
+        "text": "女王双腿抱住男仆腰部命其疯狂胡乱抽插30秒",
         "executor": "female",
         "moveDelta": 0
       },
@@ -2509,7 +2498,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "女王剥跟香蕉，反复紫薇后喂男仆吃掉",
+        "text": "女王剥跟香蕉，反复自慰后喂男仆吃掉",
         "executor": "female",
         "moveDelta": 0
       },
@@ -2534,7 +2523,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "用gui头为女王胸部按摩两分钟",
+        "text": "用龟头为女王胸部按摩两分钟",
         "executor": "male",
         "moveDelta": 0
       },
@@ -2554,17 +2543,12 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "命男仆用龟头不停摩擦阴蒂和阴道三分钟（禁止进入）",
+        "text": "命男仆用龟头不停摩擦阴蒂和阴道1分钟（禁止进入）",
         "executor": "female",
         "moveDelta": 0
       },
       {
-        "text": "用脉动瓶子给男仆紫薇，JJ涂油全部塞入瓶内",
-        "executor": "female",
-        "moveDelta": 0
-      },
-      {
-        "text": "命令男仆紫薇打飞机",
+        "text": "帮男仆自慰打飞机",
         "executor": "female",
         "moveDelta": 0
       },
@@ -2589,12 +2573,12 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "命令男仆用JJ蘸番茄酱喂女王吃",
+        "text": "命令男仆用JJ蘸酸奶酱喂女王吃",
         "executor": "female",
         "moveDelta": 0
       },
       {
-        "text": "用老汉推车的招式伺候女王一分钟",
+        "text": "用老汉推车的招式伺候女王30秒",
         "executor": "male",
         "moveDelta": 0
       },
@@ -2629,7 +2613,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "命男仆快速抽插拨出射在胸部涂抹均匀为胸部做jing液SPA",
+        "text": "命男仆快速抽插拨出射在胸部涂抹均匀为胸部做精液SPA",
         "executor": "female",
         "moveDelta": 0
       },
@@ -2639,7 +2623,7 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "moveDelta": 0
       },
       {
-        "text": "命男仆内射再让其口交把淌出来的jing液舔干净",
+        "text": "命男仆内射再让其口交把淌出来的精液舔干净",
         "executor": "female",
         "moveDelta": 0
       }
@@ -2922,6 +2906,62 @@ const DEFAULT_THEME_SEEDS: Array<Omit<Theme, 'modes'> & { modes?: ThemeMode[] }>
         "executor": "both",
         "moveDelta": 0
       },
+      {
+        "text": "穿上情趣内衣，男方用手抚摸女方胸和下面30秒",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
+        "text": "女方坐在男方上扭动30秒，露出骚货表情",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
+        "text": "把震动棒放入女方阴道，开机震动30秒",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
+        "text": "用震动棒刺激女方阴蒂30秒",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
+        "text": "女方帮男方用手撸管30秒",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
+        "text": "女方帮男方足交60秒",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
+        "text": "女方帮男方口交60秒",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
+        "text": "男方帮女方口交60秒",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
+        "text": "女方双脚夹住男方JJ，男方抽动30秒",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
+        "text": "女方撕坏脚后跟丝袜，套住男方JJ足交30秒",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      {
+        "text": "女方脱下丝袜，套住男方JJ撸动30秒",
+        "executor": "both",
+        "moveDelta": 0
+      },
+      
       
     ]
   },
